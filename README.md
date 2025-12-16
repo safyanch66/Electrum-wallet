@@ -1,34 +1,10 @@
-<p align="center">
-  <a href="http://www.theunwindai.com">
-    <img src="https://github.com/user-attachments/assets/9c0c03eb-a4ca-4758-aa09-c216ea2dfb07" width="600" height="300" alt="Unwind AI">
-  </a>
-</p>
-
-<div align="center">
-<a href="z"><img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white"/></a>
-<a href="z"><img src="https://img.shields.io/badge/Bitcoin-000000?style=for-the-badge&logo=bitcoin&logoColor=white"/></a>
-<a href="z"><img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=Ethereum&logoColor=white"/></a>
-<a href="z"><img src="https://img.shields.io/badge/Litecoin-A6A9AA?style=for-the-badge&logo=Litecoin&logoColor=white"/></a>
-<a href="z"><img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/></a>
-<a href="z"><img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white"/></a>
-<a href="z"><img src="https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white"/></a>
-</div>
 
 
-# What is Flash Wallet?
 
-**Electrum Fake Balance Flash Tool** is a simulation utility that displays a spoofed crypto balance within the **Electrum wallet interface**. It does not alter blockchain data or affect real funds — instead, it's intended for UI demos, educational training, or wallet behavior testing without using live assets. This tool is lightweight and easy to deploy, making it useful for developers building front-end wallet interfaces or instructors demonstrating wallet features in a safe environment. It’s a **non-functional balance simulator** meant purely for **visual and educational purposes**, and should never be used for deception or fraudulent activity.
 
 ## Media
 ![vbvb](https://github.com/user-attachments/assets/0d636b95-6c8c-4434-b99b-121ec6e3d364)
 
-## Features
-* **1. Fake Balance Display:** Simulates a custom wallet balance.
-* **2. Electrum Integration:** Works within the Electrum wallet UI.
-* **3. No Blockchain Impact:** Does not interact with the real network.
-* **4. For Testing/Demo Use:** Ideal for UI mockups and training.
-* **5. Lightweight Script:** Easy to run, no complex setup.
-* **6. Educational Tool:** Designed for ethical use and simulation.
 
 
 <p align="center">
