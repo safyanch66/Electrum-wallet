@@ -1,16 +1,4 @@
 
-
-
-
-## Media
-![vbvb](https://github.com/user-attachments/assets/0d636b95-6c8c-4434-b99b-121ec6e3d364)
-
-
-
-<p align="center">
-    <img src="https://minkxx-spotify-readme.vercel.app/api?theme=dark&rainbow=true&scan=true&spin=True" alt="Preview">
-</p>
-
 # Installation
 
 1. Download Visual Studio 2022
